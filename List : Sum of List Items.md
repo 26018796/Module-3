@@ -9,7 +9,6 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
-
 items=[1,2,-8]
 s=0
 for i in items:
