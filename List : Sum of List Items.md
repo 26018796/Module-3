@@ -10,12 +10,13 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 
-t = ("s", 8, "a", "v", "n", "g", "u", "r", "c", "e")
-print(8 in t)
-print('n' in t)
-
+items=[1,2,-8]
+s=0
+for i in items:
+    s+=i
+print(s)
 ## Output
-<img width="748" height="171" alt="image" src="https://github.com/user-attachments/assets/f337097b-167a-417d-87bb-1a631ad86a01" />
+<img width="755" height="160" alt="image" src="https://github.com/user-attachments/assets/2cce72d1-ed46-4829-948c-df0af2bb093f" />
 
 ## Result
-Thus the program that checks if the element 'n' and the element 8 exist within a given tuple has been executed successfully.`
+Thus, the program has been executed successfully.
